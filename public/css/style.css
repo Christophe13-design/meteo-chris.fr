@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 75px minmax(calc(100vh - 175px), auto) 100px;
+    margin: 0rem;
+    padding: 0rem;
+}
+
+/******************************************/
+/****** CONFIGURATION HEADER-FOOTER *******/
+/******************************************/
+nav{
+    background-color: #f2f2f2;
+    border-bottom: 1px solid #999999;
+}
+
+nav img{
+    width: 40px;
+}
+
+nav a,
+.nav-link{
+    transition: all 500ms ease;
+    &:hover{
+        font-weight: bold;
+        text-decoration: underline;
+    }
+
+}
+
+footer{
+    border-top: 1px solid #999999;
+    background-color: #f2f2f2;
+    padding: 0rem 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/******************************************/
+/*********** CONFIGURATION HOME ***********/
+/******************************************/
+.home__main{
+   background-image: url('../img/backgrounds/ciel-bleu.jpg');
+   background-position: center;
+   background-size: cover;
+}
+
+.home__main h1{
+    position: fixed;
+    font-size: 5rem;
+    font-weight: bold;
+    color: orange;
+    top: 43vh;
+    animation: translateFromLeft 1000ms ease forwards;
+    left: -40rem;
+}
+
+.home__main h2{
+    position: fixed;
+    font-weight: bold;
+    color: orange;
+    top: 53vh;
+    animation: translateFromLeft 1000ms ease forwards;
+    left: -40rem;
+}
+
+.--translateFromLeft{
+    animation: translateFromLeft 500ms ease forwards;
+    left: -20rem;
+}
+
+.--translateFromRight{
+    animation: translateFromRight 500ms ease forwards;
+    left: 1rem;
+}
+
+@keyframes translateFromLeft{
+    100%{left: 1rem;}
+}
+
+@keyframes translateFromRight{
+    100%{left: -20rem;}
+}
+
+/******************************************/
+/*********** CONFIGURATION AUTH ***********/
+/******************************************/
+.auth__main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.container{
+    margin: 4rem auto;
+    width: 500px;
+    border: 1px solid hsl(0, 0%, 90%);
+    border-radius: 8px;
+}
+
+.container form{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin: 1rem 1rem;
+}
+
+.auth__main h1{
+    text-align: center;
+}
+
+#submit{
+    width: 150px;
+}
+
+.alert{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+
+
+/******************** NOS services   **********************/
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.service-card {
+  background: #f9f9f9;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+
+.service-card i {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #0077b6;
+}
